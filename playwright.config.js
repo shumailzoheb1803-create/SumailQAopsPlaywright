@@ -1,0 +1,29 @@
+// @ts-check
+import { defineConfig, devices } from '@playwright/test';
+
+
+/**
+ * @see https://playwright.dev/docs/test-configuration
+ */
+export default defineConfig({
+  testDir: './tests',
+  retries : 1,
+  workers : 5,
+  timeout: 50*1000,
+  expect:
+  {
+    timeout:50*1000,
+  },
+  reporter: 'html',
+  use: {
+
+    browserName : 'chromium',
+    headless: false,
+    screenshot : 'on',
+    trace : 'on', 
+  },
+
+
+
+});
+
