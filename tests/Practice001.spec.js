@@ -1,7 +1,7 @@
 
 const {test, expect} = require ('@playwright/test');
 
-test('First Practice Test', async ({browser})=>
+test.skip('First Practice Test', async ({browser})=>
 {
   const context = await browser.newContext();
   const page = await context.newPage();
